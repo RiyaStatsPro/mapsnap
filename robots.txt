@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the Sitemap URL below with your actual GitHub Pages URL after deploying
+Sitemap: https://example.github.io/mapsnap/sitemap.xml
