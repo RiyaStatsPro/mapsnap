@@ -1,50 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MapSnap — Free Google Maps Photo Preview &amp; Image Downloader</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MapSnap: Free Google Maps Photo Preview &amp; Image Downloader</title>
   <meta name="description" content="Preview and download high-resolution photos from Google Maps, Street View, and maps.app.goo.gl share links online for free. Instant, no login required." />
   <meta name="keywords" content="google maps photo downloader, google maps image preview, download google maps photo, maps.app.goo.gl image extractor, street view photo downloader, googleusercontent high res" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="MapSnap" />
-  <meta name="theme-color" content="#ffffff" />
-
-  <!-- Canonical URL -->
+  <meta name="theme-color" id="themeColorMeta" content="#f6f8fc" />
   <link rel="canonical" href="https://riyastatspro.github.io/mapsnap/" />
-
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23121212'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='18' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E" />
-
-  <!-- Open Graph / Social Sharing -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M16 25s-6.5-5.6-6.5-10.4A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 6.5 6.6C22.5 19.4 16 25 16 25z' fill='%23fff'/%3E%3Ccircle cx='16' cy='14.6' r='2.6' fill='%232563eb'/%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="The MapSnap" />
-  <meta property="og:title" content="MapSnap — Free Google Maps Photo Preview &amp; Image Downloader" />
+  <meta property="og:site_name" content="MapSnap" />
+  <meta property="og:title" content="MapSnap: Free Google Maps Photo Preview &amp; Image Downloader" />
   <meta property="og:description" content="Paste any Google Maps photo URL, Street View link, or maps.app.goo.gl share link to preview and download high-resolution images free." />
   <meta property="og:url" content="https://riyastatspro.github.io/mapsnap/" />
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="MapSnap — Free Google Maps Photo Preview &amp; Downloader" />
+  <meta name="twitter:title" content="MapSnap: Free Google Maps Photo Preview &amp; Downloader" />
   <meta name="twitter:description" content="Instant browser-based tool to preview and download full-resolution Google Maps photos and Street View images for free." />
-
-  <!-- Structured Data: WebApplication + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "WebApplication",
-        "name": "The MapSnap — Google Maps Photo Preview & Downloader",
+        "name": "MapSnap: Google Maps Photo Preview & Downloader",
         "description": "Free online tool to preview and download high-resolution photos from Google Maps URLs, maps.app.goo.gl share links, and Street View panoramas.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "All",
         "browserRequirements": "Requires JavaScript",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "featureList": [
           "Preview Google Maps photo links in high resolution",
           "Support for maps.app.goo.gl short share URLs",
@@ -59,277 +45,359 @@
           {
             "@type": "Question",
             "name": "Is MapSnap free to use for downloading Google Maps photos?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, MapSnap is 100% free to use with no account, registration, or daily limits. It runs directly in your web browser."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, MapSnap is 100% free to use with no account, registration, or daily limits. It runs directly in your web browser." }
           },
           {
             "@type": "Question",
             "name": "How do I get a Google Maps photo link to preview?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Open Google Maps, select a place, click on any photo to open it full screen, and copy the URL from your browser address bar or use the Share -> Copy link option."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Open Google Maps, select a place, click on any photo to open it full screen, and copy the URL from your browser address bar or use the Share -> Copy link option." }
           },
           {
             "@type": "Question",
             "name": "Can I download Google Maps images in Original or 4K resolution?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Once your image loads, you can switch between Medium, HD, Full HD, 4K, and Original (=s0) resolution before downloading."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Once your image loads, you can switch between Medium, HD, Full HD, 4K, and Original (=s0) resolution before downloading." }
           },
           {
             "@type": "Question",
             "name": "Does it support maps.app.goo.gl mobile share links?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, MapSnap resolves maps.app.goo.gl short links and extracts the preview image automatically. You can also configure a custom CORS proxy if needed."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, MapSnap resolves maps.app.goo.gl short links and extracts the preview image automatically. You can also configure a custom CORS proxy if needed." }
           }
         ]
       }
     ]
   }
   </script>
+  <script>
+    /* Set theme before first paint to avoid a flash. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('mapsnap-theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) { /* storage unavailable: keep light */ }
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="container">
-      <div class="utility-bar">
-        <span class="edition-label">MAPSNAP EDITION • FREE GITHUB PAGES UTILITY</span>
-        <nav class="header-actions">
-          <button id="howItWorksBtn" class="btn-ghost" type="button">How it works</button>
-          <span class="nav-sep" aria-hidden="true">|</span>
-          <button id="settingsBtn" class="btn-ghost" type="button" title="Proxy Settings">Proxy Settings</button>
-        </nav>
-      </div>
-      <div class="masthead">
-        <a href="#" class="brand">
-          <span class="brand-text">The MapSnap</span>
-        </a>
-        <p class="masthead-tagline">Google Maps Imagery &amp; Street View Extractor</p>
+  <header class="header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#tool" class="brand" aria-label="MapSnap home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 21.5s-7-6-7-11.2A7 7 0 0 1 12 3.5a7 7 0 0 1 7 6.8C19 15.5 12 21.5 12 21.5z" fill="#fff"/><circle cx="12" cy="10.2" r="2.8" fill="#2563eb"/></svg>
+        </span>
+        <span class="brand-name">Map<em>Snap</em></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#tool">Tool</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <span class="free-pill">100% Free</span>
+        <button id="settingsBtn" class="icon-btn" type="button" title="Proxy settings" aria-label="Proxy settings">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.2" fill="var(--surface)"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2.2" fill="var(--surface)"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="7" cy="17" r="2.2" fill="var(--surface)"/></svg>
+        </button>
+        <button id="themeBtn" class="icon-btn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <main class="container main">
-    <section class="hero">
-      <div class="badge">MAPS &amp; IMAGERY DESK</div>
-      <h1>Google Maps Photo Preview &amp; High-Resolution Extractor</h1>
-      <p class="subtitle">
-        Paste any Google Maps photo URL, Street View link, or <code>maps.app.goo.gl</code> share link below to inspect the full-size image and download it directly.
-      </p>
+  <section class="hero">
+    <svg class="hero-route" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+      <path d="M-40 478 C 240 420, 380 510, 620 452 S 1080 300, 1490 360" fill="none" stroke="rgba(37,99,235,.35)" stroke-width="2.5" stroke-dasharray="3 11" stroke-linecap="round"/>
+      <circle cx="620" cy="452" r="6" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+      <circle cx="1180" cy="332" r="6" fill="#fff" stroke="#06b6d4" stroke-width="3"/>
+    </svg>
+    <div class="container">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Google Maps Photo Downloader</span>
+      <h1>Preview &amp; download Google Maps photos in <span class="grad-text">full resolution</span></h1>
+      <p class="hero-sub">Paste any Google Maps photo URL, Street View link, or <code>maps.app.goo.gl</code> share link and get the original image back in seconds. No login, no extension, no watermark.</p>
+      <div class="trust-row" aria-label="Highlights">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Free forever</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>No login</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Runs in your browser</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Up to Original / 4K</span>
+      </div>
+    </div>
+  </section>
 
-      <form id="urlForm" class="search-box" autocomplete="off">
-        <div class="input-wrapper">
-          <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-          </svg>
-          <input
-            id="mapUrlInput"
-            type="url"
-            placeholder="Paste Google Maps photo link (e.g. https://maps.app.goo.gl/... or https://www.google.com/maps/...)"
-            required
-          />
-          <button id="pasteBtn" type="button" class="btn-paste" title="Paste from clipboard">Paste</button>
-          <button id="clearBtn" type="button" class="btn-clear hidden" title="Clear input">&times;</button>
+  <main class="container">
+    <div class="tool-wrap" id="tool" style="scroll-margin-top: calc(var(--header-h) + 14px);">
+      <div class="tool-card">
+        <div class="tool-label">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <label for="mapUrlInput">Paste your Google Maps link</label>
+          <button id="howItWorksBtn" class="help-link" type="button">How do I get the link?</button>
         </div>
-        <button id="submitBtn" type="submit" class="btn-primary">
-          <span class="btn-label">Preview Photo</span>
-          <span class="spinner hidden" aria-hidden="true"></span>
-        </button>
-      </form>
+        <form id="urlForm" autocomplete="off" novalidate>
+          <div class="search-row">
+            <div class="input-wrapper">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+              <input id="mapUrlInput" type="url" inputmode="url" spellcheck="false"
+                placeholder="https://maps.app.goo.gl/… or https://www.google.com/maps/…"
+                aria-label="Google Maps photo, Street View, or share link" />
+              <button id="pasteBtn" type="button" class="btn-paste" title="Paste from clipboard">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+                Paste
+              </button>
+              <button id="clearBtn" type="button" class="btn-clear hidden" title="Clear input" aria-label="Clear input">&times;</button>
+            </div>
+            <button id="submitBtn" type="submit" class="btn-primary">
+              <span class="btn-label">Preview Photo</span>
+              <span class="spinner hidden" aria-hidden="true"></span>
+            </button>
+          </div>
+        </form>
+        <div class="sample-row">
+          <span class="sample-label">Try a sample:</span>
+          <button type="button" class="sample-chip" data-sample="photo-id">Maps Photo URL</button>
+          <button type="button" class="sample-chip" data-sample="usercontent">GoogleUserContent URL</button>
+          <button type="button" class="sample-chip" data-sample="streetview">Street View URL</button>
+        </div>
+        <div class="format-pills" aria-label="Supported link formats">
+          <span>!1sAF1Qip…</span>
+          <span>maps.app.goo.gl/…</span>
+          <span>Street View panoid</span>
+          <span>googleusercontent.com</span>
+        </div>
+      </div>
+      <div id="statusBanner" class="status-banner info hidden" role="alert" aria-live="polite"></div>
+    </div>
 
-      <div class="sample-links">
-        <span>Try sample:</span>
-        <button type="button" class="sample-chip" data-sample="photo-id">Maps Photo URL</button>
-        <button type="button" class="sample-chip" data-sample="usercontent">GoogleUserContent URL</button>
-        <button type="button" class="sample-chip" data-sample="streetview">Street View URL</button>
+    <!-- Result -->
+    <section id="resultSection" class="result-section hidden" aria-label="Photo preview result">
+      <div class="result-card">
+        <div class="result-header">
+          <div class="result-meta">
+            <span id="sourceTypeBadge" class="meta-badge">Google Maps Photo</span>
+            <span id="dimensionsBadge" class="meta-badge meta-dim">Loading size…</span>
+          </div>
+          <div class="resolution-group" id="resolutionGroup" role="group" aria-label="Resolution selector">
+            <button type="button" class="res-btn" data-res="s0" aria-pressed="false">Original</button>
+            <button type="button" class="res-btn" data-res="w3840" aria-pressed="false">4K</button>
+            <button type="button" class="res-btn active" data-res="w1920" aria-pressed="true">Full HD</button>
+            <button type="button" class="res-btn" data-res="w1200" aria-pressed="false">HD</button>
+            <button type="button" class="res-btn" data-res="w600" aria-pressed="false">Medium</button>
+          </div>
+        </div>
+        <div class="preview-stage" id="previewStage">
+          <div id="imageLoader" class="image-loader">
+            <div class="shimmer-box" aria-hidden="true"></div>
+            <div class="loader-caption"><span class="spinner-lg" aria-hidden="true"></span><p>Loading high-resolution preview…</p></div>
+          </div>
+          <img id="previewImage" alt="Google Maps photo preview" class="preview-img hidden" referrerpolicy="no-referrer" title="Click to zoom" />
+          <div id="stageError" class="stage-error hidden">
+            <h3>This image could not be loaded</h3>
+            <p>The photo may have been removed, or the link may no longer be valid. The direct link below is still yours to try in a new tab.</p>
+            <button id="retryBtn" type="button" class="btn-secondary">Try again</button>
+          </div>
+          <button id="zoomHintBtn" type="button" class="zoom-hint hidden" title="View full screen">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            Zoom
+          </button>
+        </div>
+        <div class="result-footer">
+          <div class="direct-url-box">
+            <label for="directUrlOutput">Direct image link</label>
+            <div class="direct-url-row">
+              <input id="directUrlOutput" type="text" readonly spellcheck="false" aria-label="Direct image link" />
+              <button id="copyUrlBtn" type="button" class="btn-secondary">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span>Copy Link</span>
+              </button>
+            </div>
+          </div>
+          <div class="action-buttons">
+            <button id="downloadBtn" type="button" class="btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span class="dl-label">Download Image</span>
+            </button>
+            <a id="openTabBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Open in new tab
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Status / Error Banner -->
-    <div id="statusBanner" class="status-banner hidden" role="alert"></div>
-
-    <!-- Main 2-Column Editorial Workspace + Sidebar -->
-    <div class="workspace-layout">
-      <div class="workspace-main">
-        <!-- Result Preview Card -->
-        <section id="resultSection" class="result-section hidden">
-          <div class="result-card">
-            <div class="result-header">
-              <div class="result-meta">
-                <span id="sourceTypeBadge" class="meta-badge">Google Maps Photo</span>
-                <span id="dimensionsBadge" class="meta-badge meta-dim">Loading size...</span>
-              </div>
-              <div class="resolution-group" id="resolutionGroup" aria-label="Resolution selector">
-                <button type="button" class="res-btn" data-res="s0">Original</button>
-                <button type="button" class="res-btn" data-res="w3840">4K</button>
-                <button type="button" class="res-btn active" data-res="w1920">Full HD</button>
-                <button type="button" class="res-btn" data-res="w1200">HD</button>
-                <button type="button" class="res-btn" data-res="w600">Medium</button>
-              </div>
-            </div>
-
-            <div class="preview-stage" id="previewStage">
-              <div id="imageLoader" class="image-loader">
-                <div class="shimmer-box"></div>
-                <div class="loader-caption">
-                  <div class="spinner-lg"></div>
-                  <p>Loading high-resolution preview...</p>
-                </div>
-              </div>
-              <img id="previewImage" alt="Google Maps photo preview" class="preview-img hidden" referrerpolicy="no-referrer" title="Click to zoom" />
-              <button id="zoomHintBtn" type="button" class="zoom-hint hidden" title="View full screen">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <polyline points="9 21 3 21 3 15"></polyline>
-                  <line x1="21" y1="3" x2="14" y2="10"></line>
-                  <line x1="3" y1="21" x2="10" y2="14"></line>
-                </svg>
-                Zoom
-              </button>
-            </div>
-
-            <div class="result-footer">
-              <div class="direct-url-box">
-                <label for="directUrlOutput">Direct Image Link</label>
-                <div class="direct-url-row">
-                  <input id="directUrlOutput" type="text" readonly />
-                  <button id="copyUrlBtn" type="button" class="btn-secondary">Copy Link</button>
-                </div>
-              </div>
-
-              <div class="action-buttons">
-                <button id="downloadBtn" type="button" class="btn-primary">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                    <polyline points="7 10 12 15 17 10"></polyline>
-                    <line x1="12" y1="15" x2="12" y2="3"></line>
-                  </svg>
-                  Download Image
-                </button>
-                <a id="openTabBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                  Open Tab
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Supported Formats -->
-        <section class="features-grid reveal" aria-label="Supported Google Maps URL formats">
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                <circle cx="8.5" cy="8.5" r="1.5"></circle>
-                <polyline points="21 15 16 10 5 21"></polyline>
-              </svg>
-            </div>
-            <h2>1. Direct Maps Photo URLs</h2>
-            <p>Copy the browser URL while viewing any photo on Google Maps (contains <code>!1sAF1Qip...</code>). Extracted 100% locally in your browser.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-              </svg>
-            </div>
-            <h2>2. Short Share Links</h2>
-            <p>Paste <code>maps.app.goo.gl/...</code> or place links shared from mobile. Resolves the page preview image automatically via CORS proxy.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-              </svg>
-            </div>
-            <h2>3. Street View &amp; Direct CDN</h2>
-            <p>Supports Street View panorama URLs (<code>panoid</code>) and direct <code>googleusercontent.com</code> links with Original, 4K, Full HD, and HD control.</p>
-          </article>
-        </section>
-
-        <!-- Editorial Guide & FAQ -->
-        <section class="editorial-section reveal" aria-label="Guide and Frequently Asked Questions">
-          <div class="editorial-grid">
-            <article class="editorial-guide">
-              <span class="section-kicker">USER GUIDE</span>
-              <h2>How to Preview &amp; Download Google Maps Photos</h2>
-              <p>
-                Google Maps does not offer a built-in download button for place photos. MapSnap reads the underlying photo identifier directly from the link you paste.
-              </p>
-              <ol class="guide-list">
-                <li><span class="step-num">1</span><span><strong>Find a Place:</strong> Open Google Maps on your phone or desktop browser.</span></li>
-                <li><span class="step-num">2</span><span><strong>Open the Photo:</strong> Tap or click on the photo you want to save.</span></li>
-                <li><span class="step-num">3</span><span><strong>Copy the Link:</strong> Copy the address bar URL or tap <em>Share &rarr; Copy link</em>.</span></li>
-                <li><span class="step-num">4</span><span><strong>Choose Quality:</strong> Paste above, pick Original or 4K, and click <em>Download Image</em>.</span></li>
-              </ol>
-            </article>
-
-            <div class="editorial-faq">
-              <span class="section-kicker">FREQUENTLY ASKED QUESTIONS</span>
-              <h2>Common Questions</h2>
-
-              <details class="faq-item" open>
-                <summary>Is this Google Maps photo downloader completely free?</summary>
-                <p>Yes. MapSnap is free forever, requires no sign-up or API key, and works directly in your browser.</p>
-              </details>
-
-              <details class="faq-item">
-                <summary>Why do desktop photo URLs load faster than short links?</summary>
-                <p>Desktop Google Maps photo URLs already contain the photo ID (<code>!1sAF1Qip...</code>), so MapSnap extracts the image instantly on your device without needing an external proxy.</p>
-              </details>
-
-              <details class="faq-item">
-                <summary>What is the highest image quality I can download?</summary>
-                <p>Select the <strong>Original</strong> option to fetch the maximum uncropped resolution (<code>=s0</code>) uploaded to Google Maps.</p>
-              </details>
-
-              <details class="faq-item">
-                <summary>Do I need to install a Chrome extension or app?</summary>
-                <p>No installation is needed. Everything runs cleanly as a lightweight web tool on desktop and mobile browsers.</p>
-              </details>
-            </div>
-          </div>
-        </section>
+    <!-- Supported formats -->
+    <section class="section" aria-label="Supported Google Maps URL formats">
+      <div class="section-head center reveal">
+        <span class="section-kicker">Supported links</span>
+        <h2>Three kinds of links, one tool</h2>
+        <p>However the link reached you, copied from a desktop browser, shared from the mobile app, or pulled from Street View, MapSnap reads it.</p>
       </div>
-
-      <!-- Sticky Right Sidebar -->
-      <aside class="workspace-sidebar">
-        <section id="historySection" class="sidebar-card history-section hidden">
-          <div class="history-header">
-            <div>
-              <span class="section-kicker">ARCHIVE</span>
-              <h2>Recent Previews</h2>
-            </div>
-            <button id="clearHistoryBtn" type="button" class="btn-ghost-sm">Clear</button>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
           </div>
-          <div id="historyGrid" class="history-grid"></div>
-        </section>
+          <h3>Direct Maps photo URLs</h3>
+          <p>Copy the browser URL while viewing any photo on Google Maps. It contains the photo ID (<code>!1sAF1Qip…</code>), so extraction happens instantly, 100% locally in your browser.</p>
+          <div class="feature-example">google.com/maps/…!1sAF1Qip…</div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
+          <h3>Short share links</h3>
+          <p>Paste a <code>maps.app.goo.gl</code> link shared from the mobile app, or a plain place link. MapSnap resolves it and pulls out the preview image automatically.</p>
+          <div class="feature-example">maps.app.goo.gl/xYzAbC123</div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Street View &amp; direct CDN</h3>
+          <p>Street View panorama URLs (<code>panoid</code>) and direct <code>googleusercontent.com</code> links work too, with Original, 4K, Full HD and HD size control.</p>
+          <div class="feature-example">google.com/maps/@…!1s…!2e0</div>
+        </article>
+      </div>
+    </section>
 
-        <div class="sidebar-card tip-card">
-          <span class="section-kicker">EDITOR'S NOTE</span>
-          <h3>Pro Tip for Instant 4K</h3>
-          <p>
-            On desktop Google Maps, click any photo until it opens full screen, then copy the browser URL. It loads in milliseconds with full <strong>Original</strong> resolution support.
-          </p>
+    <!-- How it works -->
+    <section class="section" id="how" aria-label="How to preview and download Google Maps photos">
+      <div class="section-head center reveal">
+        <span class="section-kicker">User guide</span>
+        <h2>How to download a Google Maps photo</h2>
+        <p>Google Maps has no built-in download button for place photos. MapSnap reads the photo identifier hidden in the link you paste, in four steps and under a minute.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Find a place</h3>
+          <p>Open Google Maps on your phone or desktop browser and search for the place.</p>
         </div>
-      </aside>
-    </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>Open the photo</h3>
+          <p>Tap or click the photo you want to save so it opens in full view.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>Copy the link</h3>
+          <p>Copy the address-bar URL, or tap <em>Share → Copy link</em> in the app.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num" aria-hidden="true">4</div>
+          <h3>Choose quality</h3>
+          <p>Paste it above, pick Original or 4K, and hit <em>Download Image</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-label="Frequently asked questions">
+      <div class="section-head center reveal">
+        <span class="section-kicker">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal open">
+          <button class="faq-q" type="button" aria-expanded="true">Is this Google Maps photo downloader completely free?
+            <span class="faq-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes. MapSnap is free forever, requires no sign-up or API key, and works directly in your browser, there is nothing to install and no daily limit.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">Why do desktop photo URLs load faster than short links?
+            <span class="faq-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Desktop Google Maps photo URLs already contain the photo ID (<code>!1sAF1Qip…</code>), so MapSnap extracts the image instantly on your device. Short <code>maps.app.goo.gl</code> links first have to be resolved through a proxy, which takes a few seconds longer.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">What is the highest image quality I can download?
+            <span class="faq-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Select the <strong>Original</strong> option to fetch the maximum uncropped resolution (<code>=s0</code>) uploaded to Google Maps. The 4K, Full HD, HD and Medium options are handy when you need a smaller file.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">Does it support maps.app.goo.gl mobile share links?
+            <span class="faq-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes, MapSnap resolves <code>maps.app.goo.gl</code> short links and extracts the preview image automatically. If the public proxies are busy, you can add your own free Cloudflare Worker proxy under Proxy Settings.</p></div></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">Do I need to install a Chrome extension or app?
+            <span class="faq-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner"><p>No installation is needed. Everything runs cleanly as a lightweight web tool on desktop and mobile browsers.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent previews -->
+    <section id="historySection" class="section history-section hidden" aria-label="Recent previews">
+      <div class="history-head">
+        <div>
+          <span class="section-kicker">Archive</span>
+          <h2 style="font-size: clamp(1.45rem, 3vw, 1.85rem); font-weight: 800;">Recent previews</h2>
+        </div>
+        <button id="clearHistoryBtn" type="button" class="btn-ghost-sm">Clear history</button>
+      </div>
+      <div id="historyGrid" class="history-grid"></div>
+    </section>
+
+    <!-- Pro tip -->
+    <section class="section" aria-label="Pro tip">
+      <div class="tip-card reveal">
+        <div class="tip-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg>
+        </div>
+        <div>
+          <span class="section-kicker">Pro tip</span>
+          <h2>For instant Original / 4K, copy from desktop</h2>
+          <p>On desktop Google Maps, click any photo until it opens full screen, then copy the browser URL. That link carries the photo ID, so MapSnap loads it in milliseconds with full <strong>Original</strong> resolution support, no proxy, no waiting.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Image Lightbox Modal -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#tool" class="brand" aria-label="MapSnap home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 21.5s-7-6-7-11.2A7 7 0 0 1 12 3.5a7 7 0 0 1 7 6.8C19 15.5 12 21.5 12 21.5z" fill="#fff"/><circle cx="12" cy="10.2" r="2.8" fill="#2563eb"/></svg>
+            </span>
+            <span class="brand-name">Map<em>Snap</em></span>
+          </a>
+          <p>A free, browser-based utility to preview and download high-resolution photos from Google Maps, Street View and share links. No login required.</p>
+        </div>
+        <div>
+          <h3>Tool</h3>
+          <div class="footer-links">
+            <a href="#tool">Preview a photo</a>
+            <a href="#how">How it works</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <h3>Settings</h3>
+          <div class="footer-links">
+            <button type="button" id="footerSettingsBtn">Proxy settings</button>
+            <button type="button" id="footerHowBtn">How to get a link</button>
+            <button type="button" id="footerThemeBtn">Toggle dark mode</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearNow">2026</span> MapSnap. Free static utility, runs entirely in your browser.</span>
+        <span class="disclaimer">MapSnap is not affiliated with, endorsed by, or sponsored by Google. Google Maps and Street View are trademarks of Google LLC. Photos belong to their respective photographers, please respect their rights when reusing images.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
   <div id="lightboxModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Full screen image preview">
     <div class="modal-backdrop" data-close-modal></div>
     <div class="lightbox-content">
@@ -338,56 +406,46 @@
     </div>
   </div>
 
-  <footer class="footer">
-    <div class="container">
-      <p>Built for free static hosting on GitHub Pages • No login required</p>
-    </div>
-  </footer>
-
-  <!-- How it works Modal -->
+  <!-- How it works modal -->
   <div id="howModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="howModalTitle">
     <div class="modal-backdrop" data-close-modal></div>
     <div class="modal-content">
       <div class="modal-header">
-        <h2 id="howModalTitle">How to Get a Google Maps Photo Link</h2>
-        <button type="button" class="modal-close" data-close-modal>&times;</button>
+        <h2 id="howModalTitle">How to get a Google Maps photo link</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
       </div>
       <ol class="modal-steps">
         <li>Open <strong>Google Maps</strong> on desktop or mobile and search for a place.</li>
         <li>Click on any <strong>photo</strong> of that place so it opens in full view.</li>
-        <li>Copy the link from your browser address bar (or click <strong>Share &rarr; Copy link</strong>).</li>
+        <li>Copy the link from your browser address bar, or tap <strong>Share → Copy link</strong> in the app.</li>
         <li>Paste the link into <strong>MapSnap</strong> and click <strong>Preview Photo</strong>.</li>
       </ol>
-      <p class="modal-note">
-        <strong>Tip:</strong> Desktop browser URLs (with <code>!1sAF1Qip...</code>) load fastest because they don't need any external proxy.
-      </p>
+      <p class="modal-note"><strong>Tip:</strong> Desktop browser URLs (with <code>!1sAF1Qip…</code>) load fastest because they don't need any external proxy.</p>
     </div>
   </div>
 
-  <!-- Proxy Settings Modal -->
+  <!-- Proxy settings modal -->
   <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
     <div class="modal-backdrop" data-close-modal></div>
     <div class="modal-content">
       <div class="modal-header">
-        <h2 id="settingsModalTitle">CORS Proxy Settings</h2>
-        <button type="button" class="modal-close" data-close-modal>&times;</button>
+        <h2 id="settingsModalTitle">CORS proxy settings</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
       </div>
-      <p class="modal-note">
-        Short links like <code>maps.app.goo.gl</code> require a proxy to read the preview image from a static website. By default, MapSnap tries public proxies, or you can enter your own free Cloudflare Worker URL below.
-      </p>
+      <p style="color: var(--text-2); font-size: .96rem;">Short links like <code>maps.app.goo.gl</code> need a proxy to read the preview image from a static website. MapSnap tries public proxies by default, or you can enter your own free Cloudflare Worker URL below.</p>
       <div class="form-group">
-        <label for="customProxyInput">Custom Proxy URL (optional)</label>
-        <input id="customProxyInput" type="url" placeholder="https://your-worker.workers.dev/?url=" />
+        <label for="customProxyInput">Custom proxy URL (optional)</label>
+        <input id="customProxyInput" type="url" inputmode="url" spellcheck="false" placeholder="https://your-worker.workers.dev/?url=" />
+        <p class="form-hint">The target link is appended (URL-encoded) to this address. Use <code>{url}</code> in the address if your proxy expects it somewhere else.</p>
       </div>
       <div class="modal-actions">
-        <button id="saveProxyBtn" type="button" class="btn-primary">Save</button>
-        <button id="resetProxyBtn" type="button" class="btn-secondary">Reset Default</button>
+        <button id="saveProxyBtn" type="button" class="btn-primary">Save proxy</button>
+        <button id="resetProxyBtn" type="button" class="btn-secondary">Reset default</button>
       </div>
     </div>
   </div>
 
-  <div id="toast" class="toast hidden"></div>
-
-  <script src="app.js"></script>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
 </body>
 </html>
